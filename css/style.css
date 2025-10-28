@@ -3,11 +3,53 @@
   padding: 0px;
 }
 .nav {
-  height: 5vh;
+  height: 8vh;
   width: 100%;
-  background-color: red;
+  background-color: white;
 }
 
-.nav .list {
-  text-align: center;
+.nav2 {
+  height: 7vh;
+  width: 100%;
+  background-color: #015490;
+  /* display: inline-flex; */
+  align-content: center;
+}
+
+.nav2 #detect-location {
+  float: right;
+  height: 5vh;
+  width: 7%;
+  background-color: #015490;
+  color: white;
+  border: 1px solid white;
+  border-radius: 10px;
+  margin-right: 4%;
+}
+
+.nav2 #detect-location:hover {
+  background-color: white;
+  color: #015490;
+  border: 1px solid #015490;
+  border-radius: 10px;
+  margin-right: 4%;
+  font-weight: bold;
+  transition-delay: 20ms;
+}
+
+.nav2 #loc-box {
+  height: 70%;
+  width: 3%;
+  margin-left: 2%;
+  border-radius: 200px;
+  background-color: #519dd3;
+  align-content: center;
+}
+
+.nav2 #loc-box span {
+  margin-left: 13px;
+}
+
+.nav2 #loc-text {
+  position: relative;
 }
