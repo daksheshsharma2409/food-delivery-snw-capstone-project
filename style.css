@@ -1,0 +1,13 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.nav {
+  height: 5vh;
+  width: 100%;
+  background-color: red;
+}
+
+.nav .list {
+  text-align: center;
+}
